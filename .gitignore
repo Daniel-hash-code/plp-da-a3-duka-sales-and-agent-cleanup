@@ -3,9 +3,14 @@ duka_sales.csv
 agents.csv
 agent_transactions.csv
 
+# Temporary setup archive
+initial_setup_files.zip
+
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
 # Jupyter temporary files
 .ipynb_checkpoints/
